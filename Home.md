@@ -20,7 +20,7 @@ The project is organized into several components, including network devices, men
 
 * Device Connectivity: Connect and disconnect devices, visualize the network adjacency list.
 
-## Project Structure
+# Project Structure
 ## Network
 The Network package is responsible for managing the topology of the network and the interactions between the devices.
 
