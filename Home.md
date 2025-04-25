@@ -21,7 +21,7 @@ The project is organized into several components, including network devices, men
 * Device Connectivity: Connect and disconnect devices, visualize the network adjacency list.
 
 ## Project Structure
-**### Network**
+## Network
 The Network package is responsible for managing the topology of the network and the interactions between the devices.
 
 ### Classes:
@@ -39,7 +39,7 @@ The Network package is responsible for managing the topology of the network and 
 * Includes methods for device search based on IP addresses and names.
 
 
-**### 2. Devices**
+## Devices
 The Devices package contains the different types of devices that can be part of the network, such as computers, switches, routers, and servers.
 
 ### Classes:
@@ -51,7 +51,7 @@ The Devices package contains the different types of devices that can be part of 
 2. VLANInterface
 * Represents a VLAN interface, which stores an IP address for a specific VLAN.
 
-**### Menus**
+## Menus
 The Menus package provides different interfaces for the user to interact with the simulation.
 
 ### Classes:
@@ -90,6 +90,7 @@ In Free Mode, you have full control over the network setup. You can:
 * Register devices and connect them.
 * Configure IP addresses and VLANs.
 * Disconnect devices and view the topology.
+* Etc...
 
 ### Guided Mode
-* In Guided Mode, you are taken through a series of steps to configure the network. This is ideal for users who are not familiar with network configurations and need a structured approach.
+In Guided Mode, you are taken through a series of steps to configure the network. This is ideal for users who are not familiar with network configurations and need a structured approach.
